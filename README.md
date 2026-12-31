@@ -4,7 +4,7 @@ SQL Server pipeline that audits, quarantines and models SaaS subscription data.
 
 ## Data Caveats
 
-_Author: Sandra_
+_Author: Sandra Uzoamaka Ani_
 
 This project uses RavenStack, a fully synthetic dataset by River @ Rivalytics. Results show method, not real customer behaviour. Counts below come from the 5 source CSVs, which cover January 2023 to December 2024.
 
